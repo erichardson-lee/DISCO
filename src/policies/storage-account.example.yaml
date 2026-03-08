@@ -1,0 +1,11 @@
+type: urn:disco:policy:0.1.0
+identifier: urn:disco:policy:storage-account:data:tier:ibs
+name: Storage Accounts for Important Business Systems
+description: |
+  This policy is for our important business systems (IBS) that require high
+  availability and durability. It mandates that all storage accounts used for
+  IBS must have geo-replication enabled and must be backed up for at least 4
+  weeks.
+requirements:
+  - urn:disco:requirement:storage-account:geo-replication-enabled
+  - urn:disco:requirement:storage-account:backup:4weeks

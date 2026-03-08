@@ -1,0 +1,18 @@
+type: urn:disco:requirement:0.1.0
+identifier: urn:disco:requirement:biyearly-review
+name: Bi-Yearly Review
+requirement: |
+  Documents must be reviewed every 6 months to see if they are still
+  relevant.
+justification: >
+  Regular reviews of documents ensure that the information remains accurate,
+  relevant, and up-to-date. This is particularly important for standard
+  operating procedures (SOPs), as they provide detailed instructions on how
+  to perform specific tasks or processes within an organization.
+
+  By conducting bi-yearly reviews, organizations can identify and address any
+  changes in processes, technologies, or regulations that may impact the content
+  of the documents. This helps to maintain the effectiveness and compliance of
+  the SOPs,
+versionSpecific: false
+evidenceLifetime: P6M

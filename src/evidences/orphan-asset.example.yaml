@@ -1,0 +1,13 @@
+type: urn:disco:evidence:0.1.0
+identifier: urn:disco:evidence:orphan-asset:example-1
+
+asset: disco://example.com/asset/api/example-orders-service
+requirement: urn:disco:requirement:response-time:p99:2000ms
+requirementMet: false
+
+source: Synthetic Monitoring Report
+sourceUrl: https://example.com/monitoring/reports/orders-service/p99-latency
+evidenced: 2026-03-08T22:25:00.000Z
+metadata:
+  observedP99: 2840ms
+  region: uksouth

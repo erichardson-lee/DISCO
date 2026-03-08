@@ -1,0 +1,38 @@
+{
+  "metadata": { "type": "urn:disco:evidence:0.1.0" },
+  "properties": {
+    // The type of_document must be set to "urn:disco:evidence:0.1.0" for this
+    // definition
+    "type": { "type": "string" },
+    // The Unique identifier of the evidence
+    "identifier": { "type": "string" },
+
+    // The Unique identifier of the asset
+    "asset": { "type": "string" },
+    // The Unique identifier of the requirement
+    "requirement": { "type": "string" },
+
+    // Is the requirement met by this evidence?
+    // This should be set to true if the evidence meets the requirement, and
+    // false if it does not.
+    "requirementMet": { "type": "boolean" },
+
+    // A human readable description of the source of the evidence
+    "source": { "type": "string" },
+
+    // RFC 3339 timestamp of when the evidence was observed.
+    "evidenced": { "type": "timestamp" }
+  },
+
+  "optionalProperties": {
+    // The version of the asset that was observed, if applicable
+    // MUST be set if the requirement is version specific, and SHOULD be set if
+    // the requirement is version agnostic but the evidence is version specific.
+    "assetVersion": { "type": "string" },
+
+    // A URL to the source of the evidence, if applicable
+    "sourceUrl": { "type": "string" },
+    "metadata": { "values": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

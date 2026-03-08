@@ -1,0 +1,9 @@
+type: urn:disco:asset:0.1.0
+identifier: "azurerm:/subscriptions/54244597-a067-4ac7-98a0-0da2979ba9ff/resourcegroups/YAG-Stuff/providers/Microsoft.Storage/storageAccounts/azukyagstorage01"
+metadata:
+  type: "microsoft.storage/storageaccounts"
+
+  name: "YAG Storage Account 01"
+  owner:
+    name: Edward Richardson-Lee
+    email: edward@example.com

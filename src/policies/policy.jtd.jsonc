@@ -1,0 +1,32 @@
+{
+  "metadata": { "type": "urn:disco:policy:0.1.0" },
+  "properties": {
+    // The type object must be set to "urn:disco:policy:0.1.0" if adhering
+    // to this specification.
+    "type": { "type": "string" },
+
+    // The identifier for the policy.
+    // This should be a unique identifier, and may use the urn namespace:
+    // `urn:disco:policy:<id>`
+    "identifier": { "type": "string" },
+
+    "name": { "type": "string" },
+    // Array of requirements
+    "requirements": {
+      "elements": {
+        "properties": {
+          "$ref": "requirement"
+        },
+        "optionalProperties": {
+          "metadata": { "values": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "optionalProperties": {
+    "description": { "type": "string" },
+    "metadata": { "values": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

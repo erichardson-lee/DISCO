@@ -1,0 +1,14 @@
+type: urn:disco:evidence:0.1.0
+identifier: urn:disco:evidence:biyearly-review:example-1
+
+asset: http://example.com/storage/operations/procedure/12345
+requirement: urn:disco:requirement:biyearly-review
+requirementMet: true
+
+source: Document Management System Review Log
+sourceUrl: https://example.com/documents/procedures/12345/review-history
+evidenced: 2026-03-08T20:45:00.000Z
+metadata:
+  reviewer: John Doe
+  reviewNotes: "Procedure is up to date and compliant with current standards."
+  reviewPeriod: 2025-Q2

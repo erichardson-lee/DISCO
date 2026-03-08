@@ -1,0 +1,8 @@
+type: urn:disco:asset:0.1.0
+identifier: "http://example.com/storage/operations/procedure/12345"
+parent: "urn:example.com:isms"
+metadata:
+  name: "Deployment Rollback Procedure"
+  owner:
+    name: Edward Richardson-Lee
+    email: edward@example.com

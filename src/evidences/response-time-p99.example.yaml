@@ -1,0 +1,10 @@
+type: urn:disco:evidence:0.1.0
+identifier: urn:disco:evidence:response-time-p99:example-1
+
+asset: disco://example.com/asset/functionapp/example-functionapp
+requirement: urn:disco:requirement:response-time:p99:2000ms
+requirementMet: true
+
+source: Application Insights - P99 API Latency
+sourceUrl: https://portal.azure.com/#view/AppInsightsExtension/UsageNotebookBlade/ComponentId/%2Fsubscriptions%2F54244597-a067-4ac7-98a0-0da2979ba9ff%2FresourceGroups%2FYAG-Stuff%2Fproviders%2Fmicrosoft.insights%2Fcomponents%2Fexample-functionapp-ai
+evidenced: 2026-03-08T22:10:00.000Z

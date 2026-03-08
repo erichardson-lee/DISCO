@@ -1,0 +1,24 @@
+{
+  "metadata": { "type": "urn:disco:requirement:0.1.0" },
+  "properties": {
+    // The type object must be set to "urn:disco:requirement:0.1.0" if adhering
+    // to this specification.
+    "type": { "type": "string" },
+    // The identifier for the requirement.
+    // This should be a unique identifier, and may use the urn namespace:
+    // `urn:disco:requirement:<id>`
+    "identifier": { "type": "string" },
+
+    "name": { "type": "string" },
+    "requirement": { "type": "string" },
+    "justification": { "type": "string" },
+    "versionSpecific": { "type": "boolean" }
+  },
+  "optionalProperties": {
+    // RFC 3339 duration string specifying how long evidence for this
+    // requirement should be kept.
+    // e.g. "P1Y" for one year, "P6M" for six months, etc.
+    "evidenceLifetime": { "type": "string" },
+    "metadata": { "values": { "type": "string" } }
+  }
+}

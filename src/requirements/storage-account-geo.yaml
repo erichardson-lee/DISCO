@@ -1,0 +1,17 @@
+type: urn:disco:requirement:0.1.0
+identifier: urn:disco:requirement:storage-account:geo-replication-enabled
+name: Storage Account Geo
+requirement: |
+  Storage Accounts must use geo redundant storage (GRS) or read-access
+  geo-redundant storage (RA-GRS) replication.
+justification: >
+  Geo-redundant storage (GRS) and read-access geo-redundant storage (RA-GRS)
+  replication options provide the highest level of durability and availability
+  for Azure Storage data. By replicating data to a secondary region, these
+  options help protect against regional outages and ensure that data remains
+  accessible even in the event of a disaster.
+versionSpecific: true
+
+metadata:
+  severity: high
+  category: security

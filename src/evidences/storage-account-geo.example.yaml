@@ -1,0 +1,10 @@
+type: urn:disco:evidence:0.1.0
+identifier: urn:disco:evidence:example-1
+
+asset: azurerm:/subscriptions/54244597-a067-4ac7-98a0-0da2979ba9ff/resourcegroups/YAG-Stuff/providers/Microsoft.Storage/storageAccounts/azukyagstorage01
+requirement: urn:disco:requirement:storage-account:geo-replication-enabled
+requirementMet: true
+
+source: Azure Storage Account Configuration
+sourceUrl: https://portal.azure.com/#resource//subscriptions/54244597-a067-4ac7-98a0-0da2979ba9ff/resourcegroups/YAG-Stuff/providers/Microsoft.Storage/storageAccounts/azukyagstorage01
+evidenced: 2026-03-08T21:33:08.000Z

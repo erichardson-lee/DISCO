@@ -1,0 +1,62 @@
+{
+  "discriminator": "type",
+  "mapping": {
+    "urn:disco:asset:0.1.0": {
+      "properties": { "identifier": { "type": "string" } },
+      "optionalProperties": {
+        "parent": { "type": "string" },
+        "metadata": { "values": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "urn:disco:requirement:0.1.0": {
+      "properties": {
+        "identifier": { "type": "string" },
+        "name": { "type": "string" },
+        "requirement": { "type": "string" },
+        "justification": { "type": "string" },
+        "versionSpecific": { "type": "boolean" }
+      },
+      "optionalProperties": {
+        "evidenceLifetime": { "type": "string" },
+        "metadata": { "values": { "type": "string" } }
+      }
+    },
+    "urn:disco:policy:0.1.0": {
+      "properties": {
+        "identifier": { "type": "string" },
+        "name": { "type": "string" },
+        "requirements": {
+          "elements": {
+            "properties": { "$ref": "requirement" },
+            "optionalProperties": {
+              "metadata": { "values": { "type": "string" } }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "optionalProperties": {
+        "description": { "type": "string" },
+        "metadata": { "values": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "urn:disco:evidence:0.1.0": {
+      "properties": {
+        "identifier": { "type": "string" },
+        "asset": { "type": "string" },
+        "requirement": { "type": "string" },
+        "requirementMet": { "type": "boolean" },
+        "source": { "type": "string" },
+        "evidenced": { "type": "timestamp" }
+      },
+      "optionalProperties": {
+        "assetVersion": { "type": "string" },
+        "sourceUrl": { "type": "string" },
+        "metadata": { "values": { "type": "string" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}

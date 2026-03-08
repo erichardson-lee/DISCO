@@ -1,0 +1,17 @@
+{
+  "metadata": { "type": "urn:disco:asset:0.1.0" },
+  "properties": {
+    // The type of_document must be set to "urn:disco:asset:0.1.0" for this
+    // definition
+    "type": { "type": "string" },
+    // The Unique identifier of the asset
+    "identifier": { "type": "string" }
+  },
+  "optionalProperties": {
+    // optional parent asset identifier
+    "parent": { "type": "string" },
+
+    "metadata": { "values": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

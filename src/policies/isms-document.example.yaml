@@ -1,0 +1,11 @@
+type: urn:disco:policy:0.1.0
+identifier: urn:disco:policy:isms:document
+name: ISMS Document Policy
+description: |
+  This policy defines the requirements for Information Security Management
+  System (ISMS) documentation. It mandates that all ISMS documents must be
+  reviewed and updated at least annually, and must be approved by the
+  Chief Information Security Officer (CISO) before being published.
+requirements:
+  - $ref: urn:disco:requirement:isms-document:review-update:annual
+  - $ref: urn:disco:requirement:isms-document:approval:ciso

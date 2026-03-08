@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+    "bierner.github-markdown-preview",
+    "stamminger.vscode-markdown-preview-include"
+  ]
+}

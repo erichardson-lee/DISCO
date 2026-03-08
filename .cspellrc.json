@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": ["Ellens"],
+  "ignoreWords": [],
+  "import": [],
+  "ignorePaths": [
+    "node_modules",
+    ".git",
+    ".vscode",
+    "dist",
+    "build",
+    "SPECIFICATION.md"
+  ]
+}

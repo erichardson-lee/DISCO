@@ -1,0 +1,9 @@
+type: urn:disco:requirement:0.1.0
+identifier: urn:disco:requirement:response-time:p99:2000ms
+name: "Response Time P99 < 2000ms"
+requirement: The p99 response time for requests must be under 2000ms
+justification: >
+  Quick responses are a requirement for system usabilty, and reuqests taking
+  over 2000ms are likely to cause user frustration and lead to a poor user
+  experience.
+versionSpecific: true

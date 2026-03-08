@@ -5,6 +5,15 @@
       "properties": { "identifier": { "type": "string" } },
       "optionalProperties": {
         "parent": { "type": "string" },
+        "policies": {
+          "elements": {
+            "properties": { "$ref": { "type": "string" } },
+            "optionalProperties": {
+              "metadata": { "values": { "type": "string" } }
+            },
+            "additionalProperties": false
+          }
+        },
         "metadata": { "values": { "type": "string" } }
       },
       "additionalProperties": false
@@ -28,7 +37,7 @@
         "name": { "type": "string" },
         "requirements": {
           "elements": {
-            "properties": { "$ref": "requirement" },
+            "properties": { "$ref": { "type": "string" } },
             "optionalProperties": {
               "metadata": { "values": { "type": "string" } }
             },

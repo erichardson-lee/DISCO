@@ -14,6 +14,12 @@ representing security & compliance in a computer readable format.
 ```mermaid
 ---
 title: DISCO overview
+---
+erDiagram
+  Asset }o--o{ Policy : "Asset Policies"
+  Requirement }o--o{ Policy : "Policy Requirements"
+  Evidence }o--|| Asset : "Evidence Asset"
+  Evidence }o--|| Requirement : "Evidence Requirement"
 ```
 
 ## Object Specifications

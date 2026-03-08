@@ -11,6 +11,19 @@
     // optional parent asset identifier
     "parent": { "type": "string" },
 
+    // Array of policies
+    "policies": {
+      "elements": {
+        "properties": {
+          "$ref": { "type": "string" }
+        },
+        "optionalProperties": {
+          "metadata": { "values": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    },
+
     "metadata": { "values": { "type": "string" } }
   },
   "additionalProperties": false

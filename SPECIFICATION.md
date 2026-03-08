@@ -19,6 +19,12 @@ representing security & compliance in a computer readable format.
 ```mermaid
 ---
 title: DISCO overview
+---
+erDiagram
+  Asset }o--o{ Policy : "Asset Policies"
+  Requirement }o--o{ Policy : "Policy Requirements"
+  Evidence }o--|| Asset : "Evidence Asset"
+  Evidence }o--|| Requirement : "Evidence Requirement"
 ```
 
 ## Object Specifications
@@ -71,6 +77,19 @@ an _Asset_ for future usage
   "optionalProperties": {
     // optional parent asset identifier
     "parent": { "type": "string" },
+
+    // Array of policies
+    "policies": {
+      "elements": {
+        "properties": {
+          "$ref": { "type": "string" }
+        },
+        "optionalProperties": {
+          "metadata": { "values": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    },
 
     "metadata": { "values": { "type": "string" } }
   },
@@ -250,11 +269,12 @@ surrounding a set of requirements.
     "identifier": { "type": "string" },
 
     "name": { "type": "string" },
+
     // Array of requirements
     "requirements": {
       "elements": {
         "properties": {
-          "$ref": "requirement"
+          "$ref": { "type": "string" }
         },
         "optionalProperties": {
           "metadata": { "values": { "type": "string" } }

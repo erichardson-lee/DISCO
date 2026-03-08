@@ -5,12 +5,14 @@
     "lint": "markdownlint-cli2 . && deno lint .",
     "format": "deno fmt .",
     "build-jtd": "deno run -A ./scripts/buildJtdSpec.ts",
-    "check-jtd": "deno run -A ./scripts/buildJtdSpec.ts --check",
     "build-specification": "deno run -A ./scripts/buildSpecification.ts",
+
+    "check-jtd": "deno run -A ./scripts/buildJtdSpec.ts --check",
     "check-specification": "deno run -A ./scripts/buildSpecification.ts --check",
     "check-spelling": "cspell lint -c .cspellrc.json '**/*.md' '**/*.ts' --no-progress",
 
-    "validate": "deno fmt --check . && markdownlint-cli2 . && deno task check-spelling && deno task check-specification && deno task check-jtd"
+    "build": "deno task build-jtd && deno task build-specification",
+    "check": "deno fmt --check . && markdownlint-cli2 . && deno task check-spelling && deno task check-specification && deno task check-jtd"
   },
   "devDependencies": {
     "markdownlint": "^0.40.0",

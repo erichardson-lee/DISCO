@@ -11,11 +11,12 @@
     "identifier": { "type": "string" },
 
     "name": { "type": "string" },
+
     // Array of requirements
     "requirements": {
       "elements": {
         "properties": {
-          "$ref": "requirement"
+          "$ref": { "type": "string" }
         },
         "optionalProperties": {
           "metadata": { "values": { "type": "string" } }
